@@ -211,4 +211,8 @@ __marimo__/
 
 
 # extra
-fluxbox
+fluxbo
+
+*.swp
+*.swo
+
